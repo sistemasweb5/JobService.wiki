@@ -14,3 +14,15 @@ Welcome to the JobService wiki!
 * **Backend:** Node Nest.js (TypeScript)
 * **BD:** Docker - PosgresQL
 
+
+***
+**DB Scheme:**
+Job table
+* UserClient_ID: GUID (Foreign Key)
+* UserWorker_ID: GUID (Foreign Key)
+* created_at: Timestamp
+* job_type: Varchar
+* status: Varchar
+* description: Text or Varchar
+* price: Decimal or Float (depending on the precision you need)
+* geolocation: Varchar (city, location)
