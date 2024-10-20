@@ -6,6 +6,8 @@ Welcome to the JobService wiki!
 
 2. [Miro-Architecture](https://miro.com/app/board/uXjVLSnKid4=/?share_link_id=715557578259)
 
+3. [Branches and Commits name convention](https://jalafoundation-my.sharepoint.com/:w:/g/personal/alex_paca_fundacion-jala_org/EUEaoQVEOjNLnYFEZih-nbcBLr6NI8ace0XuV96EiaUJZA?e=qDLbhZ)
+
 ***
 
 **Technologies:**
