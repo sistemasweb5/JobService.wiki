@@ -24,6 +24,6 @@ Job table
 * created_at: Timestamp
 * job_type: Varchar
 * status: Varchar
-* description: Text or Varchar
-* price: Decimal or Float (depending on the precision you need)
-* geolocation: Varchar (city, location)
+* description: Varchar
+* price: Decimal or Float
+* geolocation: Varchar (city, location)????? (we are considerating this)
