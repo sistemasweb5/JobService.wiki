@@ -18,12 +18,12 @@ Welcome to the JobService wiki!
 ***
 **DB Scheme:**
 
-Job table
-* UserClient_ID: GUID (Foreign Key)
-* UserWorker_ID: GUID (Foreign Key)
-* created_at: Timestamp
-* job_type: Varchar
-* status: Varchar
-* description: Varchar
-* price: Decimal or Float
-* geolocation: Varchar (city, location)????? (we are considerating this)
+Job Table
+- ID_Job : GUID PK
+- ID UserCLiente : GUID FK
+- ID UserTrabajador : GUUID FK (no mandatory)
+- created_at : TimeStamp
+- Job_Type varchar (plumber, electrician)
+- status varchar ( "on the way","doing", "done")
+- description (in this job i need to paint my wall 500x1000
+- price (250 $us)
