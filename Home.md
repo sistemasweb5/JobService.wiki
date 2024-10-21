@@ -20,8 +20,8 @@ Welcome to the JobService wiki!
 
 Job Table
 - ID_Job : GUID PK
-- ID UserCLiente : GUID FK
-- ID UserTrabajador : GUUID FK (no mandatory)
+- ID UserCLient : GUID FK
+- ID UserWorker : GUUID FK (no mandatory)
 - created_at : TimeStamp
 - Job_Type varchar: varchar (plumber, electrician and others)
 - status varchar: varchar ( "not assigned", "assigned","on the way","working", "done")
